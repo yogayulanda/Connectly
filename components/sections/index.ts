@@ -1,0 +1,13 @@
+export { PageHeader } from "./PageHeader";
+export { StatCard } from "./StatCard";
+export { TrafficChart } from "./TrafficChart";
+export { LeadsTable } from "./LeadsTable";
+export { WebsiteCard } from "./WebsiteCard";
+export { HeroSection } from "./HeroSection";
+export { ProblemSection } from "./ProblemSection";
+export { HowItWorksSection } from "./HowItWorksSection";
+export { FeaturesSection } from "./FeaturesSection";
+export { ProductPreviewSection } from "./ProductPreviewSection";
+export { PricingSection } from "./PricingSection";
+export { FAQSection } from "./FAQSection";
+export { CTASection } from "./CTASection";
